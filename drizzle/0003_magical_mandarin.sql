@@ -1,0 +1,21 @@
+ALTER TABLE `ideas` MODIFY COLUMN `createdAt` timestamp NOT NULL;--> statement-breakpoint
+ALTER TABLE `ideas` MODIFY COLUMN `updatedAt` timestamp NOT NULL;--> statement-breakpoint
+ALTER TABLE `key_users` MODIFY COLUMN `createdAt` timestamp NOT NULL;--> statement-breakpoint
+ALTER TABLE `kpis` MODIFY COLUMN `createdAt` timestamp NOT NULL;--> statement-breakpoint
+ALTER TABLE `kpis` MODIFY COLUMN `updatedAt` timestamp NOT NULL;--> statement-breakpoint
+ALTER TABLE `news` MODIFY COLUMN `createdAt` timestamp NOT NULL;--> statement-breakpoint
+ALTER TABLE `news` MODIFY COLUMN `updatedAt` timestamp NOT NULL;--> statement-breakpoint
+ALTER TABLE `tool_categories` MODIFY COLUMN `createdAt` timestamp NOT NULL;--> statement-breakpoint
+ALTER TABLE `tool_faqs` MODIFY COLUMN `createdAt` timestamp NOT NULL;--> statement-breakpoint
+ALTER TABLE `tool_reviews` MODIFY COLUMN `createdAt` timestamp NOT NULL;--> statement-breakpoint
+ALTER TABLE `tool_search_index` MODIFY COLUMN `createdAt` timestamp NOT NULL;--> statement-breakpoint
+ALTER TABLE `tool_search_index` MODIFY COLUMN `updatedAt` timestamp NOT NULL;--> statement-breakpoint
+ALTER TABLE `tool_tags` MODIFY COLUMN `createdAt` timestamp NOT NULL;--> statement-breakpoint
+ALTER TABLE `tools` MODIFY COLUMN `createdAt` timestamp NOT NULL;--> statement-breakpoint
+ALTER TABLE `tools` MODIFY COLUMN `updatedAt` timestamp NOT NULL;--> statement-breakpoint
+ALTER TABLE `training_feedback` MODIFY COLUMN `createdAt` timestamp NOT NULL;--> statement-breakpoint
+ALTER TABLE `training_sessions` MODIFY COLUMN `createdAt` timestamp NOT NULL;--> statement-breakpoint
+ALTER TABLE `training_sessions` MODIFY COLUMN `updatedAt` timestamp NOT NULL;--> statement-breakpoint
+ALTER TABLE `users` MODIFY COLUMN `createdAt` timestamp NOT NULL;--> statement-breakpoint
+ALTER TABLE `users` MODIFY COLUMN `updatedAt` timestamp NOT NULL;--> statement-breakpoint
+ALTER TABLE `users` MODIFY COLUMN `lastSignedIn` timestamp NOT NULL;
